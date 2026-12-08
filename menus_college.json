@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T21:16:40+01:00",
+  "updated_at": "2026-12-08T21:21:20+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -11,22 +11,22 @@
   "menus": {
     "2026-12-01": {
       "entree": [
-        "BRISURES DE CHOUX FLEURS BIO AUX OEUFS",
-        "OU POTAGE DE SAISON",
-        "OU SALADE VERTE"
+        "Brisures de choux fleurs bio aux oeufs",
+        "Ou potage de saison",
+        "Ou salade verte"
       ],
       "plat": [
-        "HAUT DE CUISSE DE POULET"
+        "Haut de cuisse de poulet"
       ],
       "accompagnement": [
-        "POMMES DAUPHINES"
+        "Pommes dauphines"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "FRUITS FRAIS D'AUTOMNE"
+        "Fruits frais d'automne"
       ],
       "not_applicable": [],
       "theme": "",
@@ -35,22 +35,22 @@
     },
     "2026-12-03": {
       "entree": [
-        "AVOCAT POIS CHICHES",
-        "OU SALADE DE RADIS AUX POMMES",
-        "OU SALADE VERTE"
+        "Avocat pois chiches",
+        "Ou salade de radis aux pommes",
+        "Ou salade verte"
       ],
       "plat": [
-        "FILET DE POISSON MEUNIERE"
+        "Filet de poisson meuniere"
       ],
       "accompagnement": [
-        "HARICOTS VERT PERSILLÉ"
+        "Haricots vert persillé"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "BAVAROIS AU CHOCOLAT"
+        "Bavarois au chocolat"
       ],
       "not_applicable": [],
       "theme": "",
@@ -59,46 +59,46 @@
     },
     "2026-12-04": {
       "entree": [
-        "Plat végétarien"
+        "Salade piedmontaise",
+        "Ou salade de pomme de terre de la mer",
+        "Ou salade verte"
       ],
       "plat": [
-        "SALADE PIEDMONTAISE",
-        "OU SALADE DE POMME DE TERRE DE LA MER",
-        "OU SALADE VERTE"
+        "Quenelles aux champignons"
       ],
-      "accompagnement": [
-        "QUENELLES AUX CHAMPIGNONS"
-      ],
+      "accompagnement": [],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "FRUITS FRAIS D'AUTOMNE"
+        "Fruits frais d'automne"
       ],
-      "not_applicable": [],
-      "theme": "",
+      "not_applicable": [
+        "accompagnement"
+      ],
+      "theme": "Plat végétarien",
       "missing_categories": [],
       "status": "complete"
     },
     "2026-12-07": {
       "entree": [
-        "CHOUX RAPÉ FRAIS AUX POMMES SAUCE CURRY",
-        "OU CAROTTE À L'ÉCHALOTTE",
-        "OU SALADE VERTE"
+        "Choux rapé frais aux pommes sauce curry",
+        "Ou carotte à l'échalotte",
+        "Ou salade verte"
       ],
       "plat": [
-        "SAUCISSE DE TOULOUSE FRAICHE"
+        "Saucisse de toulouse fraiche"
       ],
       "accompagnement": [
-        "PUREE DE POMME DE TERRE FRAICHE"
+        "Puree de pomme de terre fraiche"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "MOUSSE AU CHOCOLAT MAISON"
+        "Mousse au chocolat maison"
       ],
       "not_applicable": [],
       "theme": "",
@@ -107,20 +107,20 @@
     },
     "2026-12-08": {
       "entree": [
-        "AVOCAT POIS CHICHES",
-        "OU CELERI FRAIS AUX CHORIZO",
-        "OU SALADE VERTE"
+        "Avocat pois chiches",
+        "Ou celeri frais aux chorizo",
+        "Ou salade verte"
       ],
       "plat": [
-        "CURRY DE BUTTERNUT ET LENTILLES"
+        "Curry de butternut et lentilles"
       ],
       "accompagnement": [],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "FRUIT FRAIS"
+        "Fruit frais"
       ],
       "not_applicable": [
         "accompagnement"
@@ -131,21 +131,21 @@
     },
     "2026-12-10": {
       "entree": [
-        "TERRINE DE POISSON MAISON"
+        "Terrine de poisson maison"
       ],
       "plat": [
-        "CUISSE DE POULET SC MORILLES"
+        "Cuisse de poulet sc morilles"
       ],
       "accompagnement": [
-        "POMME DUCHESSE",
-        "ET FAGOT DE LÉGUMES"
+        "Pomme duchesse",
+        "Et fagot de légumes"
       ],
       "produit_laitier": [
-        "FROMAGE"
+        "Fromage"
       ],
       "dessert": [
-        "BUCHE DE NOEL MOUSSE NUTELLA",
-        "OU PAPILLOTES"
+        "Buche de noel mousse nutella",
+        "Ou papillotes"
       ],
       "not_applicable": [],
       "theme": "Repas de Noel",
@@ -154,22 +154,22 @@
     },
     "2026-12-11": {
       "entree": [
-        "OEUF MAYONNAISE",
-        "OU DUO DE CHOUX",
-        "OU SALADE VERTE"
+        "Oeuf mayonnaise",
+        "Ou duo de choux",
+        "Ou salade verte"
       ],
       "plat": [
-        "GRATIN DE POISSON"
+        "Gratin de poisson"
       ],
       "accompagnement": [
-        "CAROTTE FRAICHE A LA CREME"
+        "Carotte fraiche a la creme"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "FRUITS FRAIS"
+        "Fruits frais"
       ],
       "not_applicable": [],
       "theme": "",
@@ -178,22 +178,22 @@
     },
     "2026-12-14": {
       "entree": [
-        "SALADE D'ENDIVE FRAICHE A LA FOURME",
-        "OU RADIS AU BEURRE",
-        "OU SALADE VERTE"
+        "Salade d'endive fraiche a la fourme",
+        "Ou radis au beurre",
+        "Ou salade verte"
       ],
       "plat": [
-        "ESCALOPE DE DINDE FRAICHE A LA CREME"
+        "Escalope de dinde fraiche a la creme"
       ],
       "accompagnement": [
-        "PENNE"
+        "Penne"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "POMME AU FOUR AU MIEL"
+        "Pomme au four au miel"
       ],
       "not_applicable": [],
       "theme": "",
@@ -202,22 +202,22 @@
     },
     "2026-12-15": {
       "entree": [
-        "SALADE DE BLE AU JAMBON",
-        "OU SALADE DE BLE CREVETTES SURIMI",
-        "OU SALADE VERTE"
+        "Salade de ble au jambon",
+        "Ou salade de ble crevettes surimi",
+        "Ou salade verte"
       ],
       "plat": [
-        "CARBONNADE DE BOEUF FRAIS FLAMANDE"
+        "Carbonnade de boeuf frais flamande"
       ],
       "accompagnement": [
-        "CHOUX ROMANESCO SAUTÉ"
+        "Choux romanesco sauté"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "FRUIT FRAIS"
+        "Fruit frais"
       ],
       "not_applicable": [],
       "theme": "",
@@ -226,20 +226,20 @@
     },
     "2026-12-17": {
       "entree": [
-        "SALADE DE CHOUX ROUGE",
-        "OU CAROTTE À L'ÉCHALOTTE",
-        "OU SALADE VERTE"
+        "Salade de choux rouge",
+        "Ou carotte à l'échalotte",
+        "Ou salade verte"
       ],
       "plat": [
-        "POELLÉE A LA CHEVRE ET A L'OEUF"
+        "Poellée a la chevre et a l'oeuf"
       ],
       "accompagnement": [],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "ILE FLOTANTE"
+        "Ile flotante"
       ],
       "not_applicable": [
         "accompagnement"
@@ -250,20 +250,20 @@
     },
     "2026-12-18": {
       "entree": [
-        "SALADE VERTE"
+        "Salade verte"
       ],
       "plat": [
-        "TENDERS DE VOLAILLE"
+        "Tenders de volaille"
       ],
       "accompagnement": [
-        "FRITES FRAICHES"
+        "Frites fraiches"
       ],
       "produit_laitier": [
-        "FROMAGE",
-        "OU YAOURT"
+        "Fromage",
+        "Ou yaourt"
       ],
       "dessert": [
-        "SUNDAE VANILLE"
+        "Sundae vanille"
       ],
       "not_applicable": [],
       "theme": "",
