@@ -1,0 +1,39 @@
+name: Menus école et collège
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 4 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: menus
+  cancel-in-progress: false
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r requirements.txt
+      - name: École
+        id: ecole
+        continue-on-error: true
+        run: python recuperer_menus.py
+      - name: Collège
+        id: college
+        continue-on-error: true
+        run: python recuperer_college.py
+      - name: Publier les données valides
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add menus_ecole.json menus_college.json
+          if ! git diff --cached --quiet; then
+            git commit -m 'Actualisation des menus'
+            git push
+          fi
+      - name: Signaler les erreurs
+        if: steps.ecole.outcome == 'failure' || steps.college.outcome == 'failure'
+        run: exit 1
