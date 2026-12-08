@@ -1,12 +1,54 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:47:12+01:00",
+  "updated_at": "2026-12-08T21:10:30+01:00",
   "cutoff_local": "14:00",
   "sources": [
-    "Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
-    "Menus-Scolaires-du-14-au-20-decembre-2026.pdf"
+    "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
+    "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-09-au-15-novembre-2026.pdf",
+    "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-16-au-22-novembre-2026.pdf",
+    "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-23-au-29-novembre-2026.pdf",
+    "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-30-au-6-decembre-2026.pdf",
+    "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/12/Menus-Scolaires-du-14-au-20-decembre-2026.pdf"
   ],
   "menus": {
+    "2026-12-01": {
+      "entree": [
+        "Salade verte",
+        "Sauce vinaigrette"
+      ],
+      "plat": [
+        "Gratin de poisson et fruits de mer",
+        "Gratin de quenelle aux petits légumes"
+      ],
+      "accompagnement": [
+        "Brocolis vapeur"
+      ],
+      "produit_laitier": [
+        "Fromage blanc pâte lisse"
+      ],
+      "dessert": [
+        "Madeleine"
+      ]
+    },
+    "2026-12-04": {
+      "entree": [
+        "Carottes râpées",
+        "Sauce vinaigrette"
+      ],
+      "plat": [
+        "Filet de poulet sauté au beurre",
+        "Galette de légumineuses et légumes au fromage"
+      ],
+      "accompagnement": [
+        "Blé façon risotto aux champignons"
+      ],
+      "produit_laitier": [
+        "Fromage fondu"
+      ],
+      "dessert": [
+        "Purée de pomme, poire et coing"
+      ]
+    },
     "2026-12-07": {
       "entree": [
         "Salade de pâtes mais"

@@ -1,12 +1,77 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-08T20:50:44+01:00",
+  "updated_at": "2026-12-08T21:10:33+01:00",
   "cutoff_local": "14:00",
   "sources": [
-    "semaine 50pdf.pdf",
-    "semaine 51.pdf"
+    "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
+    "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210388",
+    "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213177",
+    "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213178"
   ],
   "menus": {
+    "2026-12-01": {
+      "entree": [
+        "BRISURES DE CHOUX FLEURS BIO AUX OEUFS",
+        "OU POTAGE DE SAISON",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "HAUT DE CUISSE DE POULET"
+      ],
+      "accompagnement": [
+        "POMMES DAUPHINES"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "FRUITS FRAIS D'AUTOMNE"
+      ],
+      "theme": ""
+    },
+    "2026-12-03": {
+      "entree": [
+        "AVOCAT POIS CHICHES",
+        "OU SALADE DE RADIS AUX POMMES",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "FILET DE POISSON MEUNIERE"
+      ],
+      "accompagnement": [
+        "HARICOTS VERT PERSILLÉ"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "BAVAROIS AU CHOCOLAT"
+      ],
+      "theme": ""
+    },
+    "2026-12-04": {
+      "entree": [
+        "Plat végétarien"
+      ],
+      "plat": [
+        "SALADE PIEDMONTAISE",
+        "OU SALADE DE POMME DE TERRE DE LA MER",
+        "OU SALADE VERTE"
+      ],
+      "accompagnement": [
+        "QUENELLES AUX CHAMPIGNONS"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "FRUITS FRAIS D'AUTOMNE"
+      ],
+      "theme": ""
+    },
     "2026-12-07": {
       "entree": [
         "CHOUX RAPÉ FRAIS AUX POMMES SAUCE CURRY",
