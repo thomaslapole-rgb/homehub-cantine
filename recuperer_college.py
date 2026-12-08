@@ -3,7 +3,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
 from zoneinfo import ZoneInfo
-import fitz, requests
+import pymupdf as fitz, requests
 from bs4 import BeautifulSoup
 
 URL='https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/bienvenue-au-college-curie/intendance-et-restauration/'
@@ -55,14 +55,21 @@ def fetch():
         if 'menu' in label and ('cantine' in label or 'semaine' in label) and urlsplit(u).netloc==urlsplit(URL).netloc: articles.add(u)
     if not articles: raise RuntimeError('Aucun article menu trouvé')
     for u in sorted(articles):
-        r=get(u); links=set()
+        try: r=get(u)
+        except requests.RequestException as e:
+            print(f'AVERTISSEMENT article {u}: {e}'); continue
+        links=set()
         for a in BeautifulSoup(r.text,'html.parser').select('a[href]'):
             v=urljoin(r.url,a['href']); label=a.get_text(' ',strip=True).lower(); path=unquote(v).lower()
-            if '.pdf' in path or '.pdf' in label or ('download' in path and ('semaine' in label or 'menu' in label)): links.add(v)
-        if not links: raise RuntimeError(f'Aucune pièce jointe PDF: {u}')
+            if 'lecturefichiergw.do' in path or '.pdf' in path or '.pdf' in label or ('download' in path and ('semaine' in label or 'menu' in label)): links.add(v)
+        if not links:
+            print(f'AVERTISSEMENT aucune pièce jointe PDF: {u}'); continue
         for v in sorted(links):
-            pdf=get(v)
-            if not pdf.content.startswith(b'%PDF'): raise ValueError(f'Pièce jointe non PDF: {v}')
+            try: pdf=get(v)
+            except requests.RequestException as e:
+                print(f'AVERTISSEMENT téléchargement {v}: {e}'); continue
+            if not pdf.content.startswith(b'%PDF'):
+                print(f'AVERTISSEMENT pièce jointe non PDF: {v}'); continue
             yield v,pdf.content
 
 def main():
@@ -70,12 +77,18 @@ def main():
     now=datetime.now(ZoneInfo('Europe/Paris')); meals={}; sources=[]
     inputs=((Path(p).name,Path(p).read_bytes()) for p in a.pdf) if a.pdf else fetch()
     for source,data in inputs:
-        for k,v in parse_pdf(data,source).items():
+        try: parsed=parse_pdf(data,source)
+        except Exception as e:
+            if a.pdf: raise
+            print(f'AVERTISSEMENT extraction {source}: {e}'); continue
+        print(f'PDF extrait: {source} ({len(parsed)} menus)')
+        for k,v in parsed.items():
             if k in meals and meals[k]!=v: raise ValueError(f'Menus contradictoires {k}')
             meals[k]=v
         sources.append(source)
     if not meals: raise ValueError('Aucun menu extrait')
     if not a.pdf:
+        if not any(k >= now.date().isoformat() for k in meals): raise ValueError('Aucun menu actuel ou futur nouvellement extrait; JSON conservé')
         if out.exists(): meals={**json.loads(out.read_text(encoding='utf-8')).get('menus',{}),**meals}
         meals={k:v for k,v in meals.items() if k >= (now.date()-timedelta(days=7)).isoformat()}
         if not meals: raise ValueError('Aucun menu récent')

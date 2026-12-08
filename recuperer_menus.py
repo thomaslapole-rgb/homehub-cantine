@@ -3,7 +3,7 @@ from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, unquote
 from zoneinfo import ZoneInfo
-import fitz
+import pymupdf as fitz
 import requests
 from bs4 import BeautifulSoup
 
@@ -40,7 +40,8 @@ def parse_pdf(data, source):
                     if line in KEYS: key=KEYS[line]
                     elif key and line.startswith('- '): meal[key].append(line[2:])
                     elif key and meal[key] and not re.fullmatch(r'[\d\s]+',line): meal[key][-1]+=' '+line
-                if not all(meal.values()): raise ValueError(f'Menu incomplet {dt}')
+                if not all(meal.values()):
+                    print(f'AVERTISSEMENT menu incomplet {dt}: {source}'); continue
                 meals[dt.isoformat()] = meal
     return meals
 
@@ -59,15 +60,23 @@ def main():
         if not links: raise RuntimeError('Aucun PDF scolaire trouvé : ancien JSON conservé')
         inputs=[]
         for u in sorted(links):
-            r=session.get(u,timeout=40); r.raise_for_status(); inputs.append((u,r.content))
+            try:
+                r=session.get(u,timeout=40); r.raise_for_status(); inputs.append((u,r.content))
+            except requests.RequestException as e:
+                print(f'AVERTISSEMENT téléchargement {u}: {e}')
     for source,data in inputs:
-        parsed=parse_pdf(data,source)
+        try: parsed=parse_pdf(data,source)
+        except Exception as e:
+            if args.pdf: raise
+            print(f'AVERTISSEMENT extraction {source}: {e}'); continue
+        print(f'PDF extrait: {source} ({len(parsed)} menus)')
         for k,v in parsed.items():
             if k in meals and meals[k]!=v: raise ValueError(f'Menus contradictoires : {k}')
             meals[k]=v
         sources.append(source)
     if not meals: raise RuntimeError('Aucun menu extrait')
     if not args.pdf:
+        if not any(k >= now.date().isoformat() for k in meals): raise RuntimeError('Aucun menu actuel ou futur nouvellement extrait; JSON conservé')
         if out.exists():
             old=json.loads(out.read_text(encoding='utf-8')); meals={**old.get('menus',{}),**meals}
         meals={k:v for k,v in meals.items() if k >= (now.date()-timedelta(days=7)).isoformat()}
