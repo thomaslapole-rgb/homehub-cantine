@@ -1,4 +1,4 @@
-import argparse, json, re
+import argparse, json, re, unicodedata
 from datetime import date, datetime, timedelta
 from pathlib import Path
 from urllib.parse import urljoin, urlsplit, unquote
@@ -12,6 +12,15 @@ HEADER=re.compile(r'('+'|'.join(DAYS)+r')\s+(\d{2})/(\d{2})',re.I)
 KEYS=['entree','plat','accompagnement','produit_laitier','dessert']
 
 FIELDS=('entree','plat','accompagnement','produit_laitier','dessert')
+def normalize(text):
+    return ''.join(c for c in unicodedata.normalize('NFD', text.casefold()) if unicodedata.category(c) != 'Mn')
+
+def is_theme(text):
+    return bool(re.fullmatch(r'(?:repas|plat)\s+(?:vegetarien(?:ne)?|(?:de\s+)?noel)', normalize(text).strip()))
+
+def display_case(text):
+    return text[:1].upper() + text[1:].lower() if text.isupper() else text
+
 def annotate(meal):
     missing=[k for k in FIELDS if not meal.get(k)]
     optional=meal.get('not_applicable',[])
@@ -51,7 +60,7 @@ def parse_pdf(data, source):
                 body=sorted((y,t) for x,y,x1,t in lines if left<=(x+x1)/2<right and hy+25<y<495)
                 groups=[]; theme=[]; prev=None; ambiguous=False
                 for y,t in body:
-                    if t.lower().startswith('repas '): theme.append(t); continue
+                    if is_theme(t) or t.lower().startswith('repas '): theme.append(t); continue
                     if prev is None: groups.append([t])
                     elif y-prev<19: groups[-1][-1]+=' '+t
                     elif t.upper().startswith(('OU ','ET ')): groups[-1].append(t)
@@ -59,14 +68,16 @@ def parse_pdf(data, source):
                     else: groups.append([t]); ambiguous=True
                     prev=y
                 optional=[]
-                if len(groups)==4 and theme and any('végétarien' in t.lower() for t in theme) and groups[2][0].upper().startswith(('FROMAGE','YAOURT')):
+                if len(groups)==4 and theme and any('vegetarien' in normalize(t) for t in theme) and groups[2][0].upper().startswith(('FROMAGE','YAOURT')):
                     groups.insert(2,[]); optional=['accompagnement']
                 if not ambiguous and len(groups)==5 and groups[3] and groups[3][0].upper().startswith(('FROMAGE','YAOURT')):
                     meal=dict(zip(KEYS,groups)); meal['not_applicable']=optional
                 else:
                     print(f'AVERTISSEMENT catégories ambiguës {dt}: {groups}')
                     meal={k:[] for k in KEYS}; meal['unclassified']=[t for group in groups for t in group]
-                meal['theme']=' / '.join(theme)
+                meal['theme']=' / '.join(display_case(t) for t in theme)
+                for key in KEYS + ['unclassified']:
+                    if key in meal: meal[key]=[display_case(t) for t in meal[key]]
                 meals[dt.isoformat()]=annotate(meal)
     return meals
 
