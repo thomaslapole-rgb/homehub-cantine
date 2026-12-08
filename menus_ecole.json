@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-08T21:10:30+01:00",
+  "schema_version": 2,
+  "updated_at": "2026-12-08T21:16:36+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
@@ -28,7 +28,28 @@
       ],
       "dessert": [
         "Madeleine"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
+    },
+    "2026-12-03": {
+      "entree": [
+        "Demi oeuf cuit mayonnaise"
+      ],
+      "plat": [
+        "Flan de potimarron"
+      ],
+      "accompagnement": [],
+      "produit_laitier": [
+        "Yaourt nature pot"
+      ],
+      "dessert": [
+        "Banane"
+      ],
+      "missing_categories": [
+        "accompagnement"
+      ],
+      "status": "partial"
     },
     "2026-12-04": {
       "entree": [
@@ -47,7 +68,9 @@
       ],
       "dessert": [
         "Purée de pomme, poire et coing"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-07": {
       "entree": [
@@ -65,7 +88,9 @@
       ],
       "dessert": [
         "Clémentine"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-08": {
       "entree": [
@@ -83,7 +108,9 @@
       ],
       "dessert": [
         "Pomme"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-10": {
       "entree": [
@@ -102,7 +129,9 @@
       ],
       "dessert": [
         "Crème dessert vanille"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-11": {
       "entree": [
@@ -119,7 +148,9 @@
       ],
       "dessert": [
         "Kiwi"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-14": {
       "entree": [
@@ -137,7 +168,9 @@
       ],
       "dessert": [
         "Orange"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-15": {
       "entree": [
@@ -154,7 +187,9 @@
       ],
       "dessert": [
         "Compote de pomme pot"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-17": {
       "entree": [
@@ -174,7 +209,9 @@
         "Bûche au chocolat lait et praliné",
         "Clémentine",
         "Papillotes Révillon"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-18": {
       "entree": [
@@ -194,7 +231,9 @@
       ],
       "dessert": [
         "Pomme"
-      ]
+      ],
+      "missing_categories": [],
+      "status": "complete"
     }
   }
 }

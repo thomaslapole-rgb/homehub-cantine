@@ -1,6 +1,6 @@
 {
-  "schema_version": 1,
-  "updated_at": "2026-12-08T21:10:33+01:00",
+  "schema_version": 2,
+  "updated_at": "2026-12-08T21:16:40+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -28,7 +28,10 @@
       "dessert": [
         "FRUITS FRAIS D'AUTOMNE"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-03": {
       "entree": [
@@ -49,7 +52,10 @@
       "dessert": [
         "BAVAROIS AU CHOCOLAT"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-04": {
       "entree": [
@@ -70,7 +76,10 @@
       "dessert": [
         "FRUITS FRAIS D'AUTOMNE"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-07": {
       "entree": [
@@ -91,7 +100,10 @@
       "dessert": [
         "MOUSSE AU CHOCOLAT MAISON"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-08": {
       "entree": [
@@ -110,7 +122,12 @@
       "dessert": [
         "FRUIT FRAIS"
       ],
-      "theme": "Repas végétarien"
+      "not_applicable": [
+        "accompagnement"
+      ],
+      "theme": "Repas végétarien",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-10": {
       "entree": [
@@ -130,7 +147,10 @@
         "BUCHE DE NOEL MOUSSE NUTELLA",
         "OU PAPILLOTES"
       ],
-      "theme": "Repas de Noel"
+      "not_applicable": [],
+      "theme": "Repas de Noel",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-11": {
       "entree": [
@@ -151,7 +171,10 @@
       "dessert": [
         "FRUITS FRAIS"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-14": {
       "entree": [
@@ -172,7 +195,10 @@
       "dessert": [
         "POMME AU FOUR AU MIEL"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-15": {
       "entree": [
@@ -193,7 +219,10 @@
       "dessert": [
         "FRUIT FRAIS"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-17": {
       "entree": [
@@ -212,7 +241,12 @@
       "dessert": [
         "ILE FLOTANTE"
       ],
-      "theme": "repas végétarien"
+      "not_applicable": [
+        "accompagnement"
+      ],
+      "theme": "repas végétarien",
+      "missing_categories": [],
+      "status": "complete"
     },
     "2026-12-18": {
       "entree": [
@@ -231,7 +265,10 @@
       "dessert": [
         "SUNDAE VANILLE"
       ],
-      "theme": ""
+      "not_applicable": [],
+      "theme": "",
+      "missing_categories": [],
+      "status": "complete"
     }
   }
 }
