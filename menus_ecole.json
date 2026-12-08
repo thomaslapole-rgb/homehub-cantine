@@ -1,0 +1,158 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08T20:47:12+01:00",
+  "cutoff_local": "14:00",
+  "sources": [
+    "Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
+    "Menus-Scolaires-du-14-au-20-decembre-2026.pdf"
+  ],
+  "menus": {
+    "2026-12-07": {
+      "entree": [
+        "Salade de pâtes mais"
+      ],
+      "plat": [
+        "Filet de colin sauce curry coco",
+        "Boulettes végétales"
+      ],
+      "accompagnement": [
+        "Duo de carotte et panais"
+      ],
+      "produit_laitier": [
+        "Yaourt nature pot"
+      ],
+      "dessert": [
+        "Clémentine"
+      ]
+    },
+    "2026-12-08": {
+      "entree": [
+        "Betterave vinaigrette"
+      ],
+      "plat": [
+        "Sauté de boeuf au paprika",
+        "Omelette sauce tomate"
+      ],
+      "accompagnement": [
+        "Riz pilaf"
+      ],
+      "produit_laitier": [
+        "Saint-Nectaire"
+      ],
+      "dessert": [
+        "Pomme"
+      ]
+    },
+    "2026-12-10": {
+      "entree": [
+        "Salade de chou blanc et carotte",
+        "Sauce citronnée au fromage blanc"
+      ],
+      "plat": [
+        "Rôti de porc",
+        "Gratin de pomme de terre au fromage"
+      ],
+      "accompagnement": [
+        "Purée de pomme de terre"
+      ],
+      "produit_laitier": [
+        "Mimolette"
+      ],
+      "dessert": [
+        "Crème dessert vanille"
+      ]
+    },
+    "2026-12-11": {
+      "entree": [
+        "Salade de lentilles et oignons"
+      ],
+      "plat": [
+        "Oeuf cuit dur"
+      ],
+      "accompagnement": [
+        "Epinards Béchamel"
+      ],
+      "produit_laitier": [
+        "Fromage pasteurisé portion"
+      ],
+      "dessert": [
+        "Kiwi"
+      ]
+    },
+    "2026-12-14": {
+      "entree": [
+        "Macédoine de légumes mayonnaise"
+      ],
+      "plat": [
+        "Poisson aux aromates",
+        "Oeuf cuit dur"
+      ],
+      "accompagnement": [
+        "Pâtes"
+      ],
+      "produit_laitier": [
+        "Emmenthal râpé bio"
+      ],
+      "dessert": [
+        "Orange"
+      ]
+    },
+    "2026-12-15": {
+      "entree": [
+        "Céleri Rémoulade"
+      ],
+      "plat": [
+        "Marmite de légumes et légumineuses aux épices"
+      ],
+      "accompagnement": [
+        "Semoule couscous"
+      ],
+      "produit_laitier": [
+        "Fromage pasteurisé"
+      ],
+      "dessert": [
+        "Compote de pomme pot"
+      ]
+    },
+    "2026-12-17": {
+      "entree": [
+        "Salade de perles, chou, oeuf de caille et citron confit"
+      ],
+      "plat": [
+        "Emincé de volaille aux châtaignes et champignons",
+        "Emincé de pois et blé cuit aux châtaignes et champignons"
+      ],
+      "accompagnement": [
+        "Pommes Dauphine"
+      ],
+      "produit_laitier": [
+        "Pavé d'affinois"
+      ],
+      "dessert": [
+        "Bûche au chocolat lait et praliné",
+        "Clémentine",
+        "Papillotes Révillon"
+      ]
+    },
+    "2026-12-18": {
+      "entree": [
+        "Salade verte",
+        "Sauce vinaigrette"
+      ],
+      "plat": [
+        "Filet de poisson Meunière",
+        "Pané aux épinards, céréales et fromage"
+      ],
+      "accompagnement": [
+        "Riz pilaf",
+        "Sauce à la tomate"
+      ],
+      "produit_laitier": [
+        "Yaourt nature pot"
+      ],
+      "dessert": [
+        "Pomme"
+      ]
+    }
+  }
+}

@@ -1,0 +1,172 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-08T20:50:44+01:00",
+  "cutoff_local": "14:00",
+  "sources": [
+    "semaine 50pdf.pdf",
+    "semaine 51.pdf"
+  ],
+  "menus": {
+    "2026-12-07": {
+      "entree": [
+        "CHOUX RAPÉ FRAIS AUX POMMES SAUCE CURRY",
+        "OU CAROTTE À L'ÉCHALOTTE",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "SAUCISSE DE TOULOUSE FRAICHE"
+      ],
+      "accompagnement": [
+        "PUREE DE POMME DE TERRE FRAICHE"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "MOUSSE AU CHOCOLAT MAISON"
+      ],
+      "theme": ""
+    },
+    "2026-12-08": {
+      "entree": [
+        "AVOCAT POIS CHICHES",
+        "OU CELERI FRAIS AUX CHORIZO",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "CURRY DE BUTTERNUT ET LENTILLES"
+      ],
+      "accompagnement": [],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "FRUIT FRAIS"
+      ],
+      "theme": "Repas végétarien"
+    },
+    "2026-12-10": {
+      "entree": [
+        "TERRINE DE POISSON MAISON"
+      ],
+      "plat": [
+        "CUISSE DE POULET SC MORILLES"
+      ],
+      "accompagnement": [
+        "POMME DUCHESSE",
+        "ET FAGOT DE LÉGUMES"
+      ],
+      "produit_laitier": [
+        "FROMAGE"
+      ],
+      "dessert": [
+        "BUCHE DE NOEL MOUSSE NUTELLA",
+        "OU PAPILLOTES"
+      ],
+      "theme": "Repas de Noel"
+    },
+    "2026-12-11": {
+      "entree": [
+        "OEUF MAYONNAISE",
+        "OU DUO DE CHOUX",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "GRATIN DE POISSON"
+      ],
+      "accompagnement": [
+        "CAROTTE FRAICHE A LA CREME"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "FRUITS FRAIS"
+      ],
+      "theme": ""
+    },
+    "2026-12-14": {
+      "entree": [
+        "SALADE D'ENDIVE FRAICHE A LA FOURME",
+        "OU RADIS AU BEURRE",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "ESCALOPE DE DINDE FRAICHE A LA CREME"
+      ],
+      "accompagnement": [
+        "PENNE"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "POMME AU FOUR AU MIEL"
+      ],
+      "theme": ""
+    },
+    "2026-12-15": {
+      "entree": [
+        "SALADE DE BLE AU JAMBON",
+        "OU SALADE DE BLE CREVETTES SURIMI",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "CARBONNADE DE BOEUF FRAIS FLAMANDE"
+      ],
+      "accompagnement": [
+        "CHOUX ROMANESCO SAUTÉ"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "FRUIT FRAIS"
+      ],
+      "theme": ""
+    },
+    "2026-12-17": {
+      "entree": [
+        "SALADE DE CHOUX ROUGE",
+        "OU CAROTTE À L'ÉCHALOTTE",
+        "OU SALADE VERTE"
+      ],
+      "plat": [
+        "POELLÉE A LA CHEVRE ET A L'OEUF"
+      ],
+      "accompagnement": [],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "ILE FLOTANTE"
+      ],
+      "theme": "repas végétarien"
+    },
+    "2026-12-18": {
+      "entree": [
+        "SALADE VERTE"
+      ],
+      "plat": [
+        "TENDERS DE VOLAILLE"
+      ],
+      "accompagnement": [
+        "FRITES FRAICHES"
+      ],
+      "produit_laitier": [
+        "FROMAGE",
+        "OU YAOURT"
+      ],
+      "dessert": [
+        "SUNDAE VANILLE"
+      ],
+      "theme": ""
+    }
+  }
+}
