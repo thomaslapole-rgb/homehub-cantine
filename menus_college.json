@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T21:21:20+01:00",
+  "updated_at": "2026-12-09T18:39:11+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -9,30 +9,6 @@
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213178"
   ],
   "menus": {
-    "2026-12-01": {
-      "entree": [
-        "Brisures de choux fleurs bio aux oeufs",
-        "Ou potage de saison",
-        "Ou salade verte"
-      ],
-      "plat": [
-        "Haut de cuisse de poulet"
-      ],
-      "accompagnement": [
-        "Pommes dauphines"
-      ],
-      "produit_laitier": [
-        "Fromage",
-        "Ou yaourt"
-      ],
-      "dessert": [
-        "Fruits frais d'automne"
-      ],
-      "not_applicable": [],
-      "theme": "",
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-03": {
       "entree": [
         "Avocat pois chiches",

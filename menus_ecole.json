@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-08T21:21:17+01:00",
+  "updated_at": "2026-12-09T18:39:08+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
@@ -11,27 +11,6 @@
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/12/Menus-Scolaires-du-14-au-20-decembre-2026.pdf"
   ],
   "menus": {
-    "2026-12-01": {
-      "entree": [
-        "Salade verte",
-        "Sauce vinaigrette"
-      ],
-      "plat": [
-        "Gratin de poisson et fruits de mer",
-        "Gratin de quenelle aux petits légumes"
-      ],
-      "accompagnement": [
-        "Brocolis vapeur"
-      ],
-      "produit_laitier": [
-        "Fromage blanc pâte lisse"
-      ],
-      "dessert": [
-        "Madeleine"
-      ],
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-03": {
       "entree": [
         "Demi oeuf cuit mayonnaise"
