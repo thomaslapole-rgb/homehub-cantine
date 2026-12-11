@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-10T20:14:48+01:00",
+  "updated_at": "2026-12-11T21:28:55+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -9,30 +9,6 @@
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213178"
   ],
   "menus": {
-    "2026-12-03": {
-      "entree": [
-        "Avocat pois chiches",
-        "Ou salade de radis aux pommes",
-        "Ou salade verte"
-      ],
-      "plat": [
-        "Filet de poisson meuniere"
-      ],
-      "accompagnement": [
-        "Haricots vert persillé"
-      ],
-      "produit_laitier": [
-        "Fromage",
-        "Ou yaourt"
-      ],
-      "dessert": [
-        "Bavarois au chocolat"
-      ],
-      "not_applicable": [],
-      "theme": "",
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-04": {
       "entree": [
         "Salade piedmontaise",
