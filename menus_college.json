@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-11T21:28:55+01:00",
+  "updated_at": "2026-12-12T20:18:16+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -9,30 +9,6 @@
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213178"
   ],
   "menus": {
-    "2026-12-04": {
-      "entree": [
-        "Salade piedmontaise",
-        "Ou salade de pomme de terre de la mer",
-        "Ou salade verte"
-      ],
-      "plat": [
-        "Quenelles aux champignons"
-      ],
-      "accompagnement": [],
-      "produit_laitier": [
-        "Fromage",
-        "Ou yaourt"
-      ],
-      "dessert": [
-        "Fruits frais d'automne"
-      ],
-      "not_applicable": [
-        "accompagnement"
-      ],
-      "theme": "Plat végétarien",
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-07": {
       "entree": [
         "Choux rapé frais aux pommes sauce curry",
