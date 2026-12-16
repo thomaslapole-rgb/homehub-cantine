@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T21:26:21+01:00",
+  "updated_at": "2026-12-16T01:00:54+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -9,54 +9,6 @@
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213178"
   ],
   "menus": {
-    "2026-12-07": {
-      "entree": [
-        "Choux rapé frais aux pommes sauce curry",
-        "Ou carotte à l'échalotte",
-        "Ou salade verte"
-      ],
-      "plat": [
-        "Saucisse de toulouse fraiche"
-      ],
-      "accompagnement": [
-        "Puree de pomme de terre fraiche"
-      ],
-      "produit_laitier": [
-        "Fromage",
-        "Ou yaourt"
-      ],
-      "dessert": [
-        "Mousse au chocolat maison"
-      ],
-      "not_applicable": [],
-      "theme": "",
-      "missing_categories": [],
-      "status": "complete"
-    },
-    "2026-12-08": {
-      "entree": [
-        "Avocat pois chiches",
-        "Ou celeri frais aux chorizo",
-        "Ou salade verte"
-      ],
-      "plat": [
-        "Curry de butternut et lentilles"
-      ],
-      "accompagnement": [],
-      "produit_laitier": [
-        "Fromage",
-        "Ou yaourt"
-      ],
-      "dessert": [
-        "Fruit frais"
-      ],
-      "not_applicable": [
-        "accompagnement"
-      ],
-      "theme": "Repas végétarien",
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-10": {
       "entree": [
         "Terrine de poisson maison"

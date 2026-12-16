@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T21:26:17+01:00",
+  "updated_at": "2026-12-16T01:00:49+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
@@ -11,46 +11,6 @@
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/12/Menus-Scolaires-du-14-au-20-decembre-2026.pdf"
   ],
   "menus": {
-    "2026-12-07": {
-      "entree": [
-        "Salade de pâtes mais"
-      ],
-      "plat": [
-        "Filet de colin sauce curry coco",
-        "Boulettes végétales"
-      ],
-      "accompagnement": [
-        "Duo de carotte et panais"
-      ],
-      "produit_laitier": [
-        "Yaourt nature pot"
-      ],
-      "dessert": [
-        "Clémentine"
-      ],
-      "missing_categories": [],
-      "status": "complete"
-    },
-    "2026-12-08": {
-      "entree": [
-        "Betterave vinaigrette"
-      ],
-      "plat": [
-        "Sauté de boeuf au paprika",
-        "Omelette sauce tomate"
-      ],
-      "accompagnement": [
-        "Riz pilaf"
-      ],
-      "produit_laitier": [
-        "Saint-Nectaire"
-      ],
-      "dessert": [
-        "Pomme"
-      ],
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-10": {
       "entree": [
         "Salade de chou blanc et carotte",
