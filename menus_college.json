@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T11:46:17+01:00",
+  "updated_at": "2026-12-18T11:20:10+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=210387",
@@ -9,29 +9,6 @@
     "https://pierreetmariecurie-loire.ent.auvergnerhonealpes.fr/lectureFichiergw.do?ID_FICHIER=213178"
   ],
   "menus": {
-    "2026-12-10": {
-      "entree": [
-        "Terrine de poisson maison"
-      ],
-      "plat": [
-        "Cuisse de poulet sc morilles"
-      ],
-      "accompagnement": [
-        "Pomme duchesse",
-        "Et fagot de légumes"
-      ],
-      "produit_laitier": [
-        "Fromage"
-      ],
-      "dessert": [
-        "Buche de noel mousse nutella",
-        "Ou papillotes"
-      ],
-      "not_applicable": [],
-      "theme": "Repas de Noel",
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-11": {
       "entree": [
         "Oeuf mayonnaise",

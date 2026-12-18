@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T11:46:13+01:00",
+  "updated_at": "2026-12-18T11:20:07+01:00",
   "cutoff_local": "14:00",
   "sources": [
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/11/Menus-Scolaires-du-07-au-13-decembre-2026.pdf",
@@ -11,27 +11,6 @@
     "https://www.mairie-sorbiers.fr/wp-content/uploads/2026/12/Menus-Scolaires-du-14-au-20-decembre-2026.pdf"
   ],
   "menus": {
-    "2026-12-10": {
-      "entree": [
-        "Salade de chou blanc et carotte",
-        "Sauce citronnée au fromage blanc"
-      ],
-      "plat": [
-        "Rôti de porc",
-        "Gratin de pomme de terre au fromage"
-      ],
-      "accompagnement": [
-        "Purée de pomme de terre"
-      ],
-      "produit_laitier": [
-        "Mimolette"
-      ],
-      "dessert": [
-        "Crème dessert vanille"
-      ],
-      "missing_categories": [],
-      "status": "complete"
-    },
     "2026-12-11": {
       "entree": [
         "Salade de lentilles et oignons"
